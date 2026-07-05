@@ -1,0 +1,75 @@
+{
+  "clean": {
+    "filas_iniciales": 36275,
+    "dropped_booking_id": true,
+    "fechas_invalidas": [
+      [
+        2018,
+        2,
+        29
+      ]
+    ],
+    "filas_fecha_invalida": 37,
+    "filas_finales": 36238,
+    "filas_eliminadas": 37,
+    "chequeos": {
+      "cero_adultos_y_ninos": 0,
+      "cero_noches": 78,
+      "precio_cero": 545,
+      "precio_negativo": 0,
+      "lead_time_negativo": 0
+    }
+  },
+  "feature_engineering": {
+    "ratio_en_rango_0_1": true,
+    "ratio_cero_sin_historial": true,
+    "pct_con_historial": 2.56,
+    "tasa_cancel_sin_historial": 33.59,
+    "tasa_cancel_con_historial": 1.62,
+    "lead_time_bin_nulos": 0,
+    "stay_type_nulos": 0,
+    "price_per_guest_negativo": 0
+  },
+  "modeling_columns": {
+    "numeric": [
+      "no_of_adults",
+      "no_of_children",
+      "lead_time",
+      "avg_price_per_room",
+      "no_of_special_requests",
+      "required_car_parking_space",
+      "total_nights",
+      "total_guests",
+      "is_family",
+      "is_high_season",
+      "is_arrival_weekend",
+      "price_per_guest",
+      "has_history",
+      "previous_cancellation_ratio",
+      "is_online_high_leadtime"
+    ],
+    "categorical": [
+      "type_of_meal_plan",
+      "room_type_reserved",
+      "market_segment_type",
+      "lead_time_bin",
+      "stay_type"
+    ],
+    "target": [
+      "y"
+    ],
+    "dropped": [
+      "booking_status",
+      "repeated_guest",
+      "no_of_previous_cancellations",
+      "no_of_previous_bookings_not_canceled",
+      "no_of_weekend_nights",
+      "no_of_week_nights",
+      "arrival_year",
+      "arrival_month",
+      "arrival_date"
+    ]
+  },
+  "n_rows_raw": 36275,
+  "n_rows_modeling": 36238
+}

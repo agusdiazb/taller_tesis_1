@@ -1,0 +1,29 @@
+[
+  {
+    "modelo": "Logistic Regression",
+    "auc_mean": 0.8665,
+    "auc_std": 0.0086,
+    "f1_mean": 0.6781,
+    "f1_std": 0.0141,
+    "recall_mean": 0.6282,
+    "recall_std": 0.0223
+  },
+  {
+    "modelo": "Random Forest",
+    "auc_mean": 0.9394,
+    "auc_std": 0.0044,
+    "f1_mean": 0.8155,
+    "f1_std": 0.0111,
+    "recall_mean": 0.7852,
+    "recall_std": 0.0142
+  },
+  {
+    "modelo": "XGBoost",
+    "auc_mean": 0.9387,
+    "auc_std": 0.0045,
+    "f1_mean": 0.8064,
+    "f1_std": 0.0121,
+    "recall_mean": 0.7716,
+    "recall_std": 0.0206
+  }
+]

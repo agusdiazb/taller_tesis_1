@@ -1,0 +1,13 @@
+{
+  "winner_model": "XGBoost",
+  "plots_generated": [
+    "fig_roc_test_tuned.png",
+    "fig_pr_test_tuned.png",
+    "fig_confusion_threshold_050.png",
+    "fig_confusion_threshold_business.png",
+    "fig_importance_random_forest.png",
+    "fig_importance_xgboost.png",
+    "fig_shap_summary_winner.png"
+  ],
+  "shap_generated": true
+}

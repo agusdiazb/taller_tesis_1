@@ -1,0 +1,4 @@
+auc_roc_test,auc_pr_test,precision_test,recall_test,f1_test,tn,fp,fn,tp,threshold,modelo,Confusion
+0.947,0.9175,0.7813,0.8549,0.8165,6455,853,517,3047,0.5,XGBoost,TN=6455 FP=853 FN=517 TP=3047
+0.9447,0.9147,0.8353,0.8157,0.8254,6735,573,657,2907,0.5,Random Forest,TN=6735 FP=573 FN=657 TP=2907
+0.8666,0.7752,0.6405,0.7907,0.7077,5726,1582,746,2818,0.5,Logistic Regression,TN=5726 FP=1582 FN=746 TP=2818

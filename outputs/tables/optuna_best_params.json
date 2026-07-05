@@ -1,0 +1,34 @@
+{
+  "lr": {
+    "best_value_auc": 0.8666005349393234,
+    "best_params": {
+      "C": 1.8893208436047837,
+      "penalty": "l1",
+      "class_weight": "balanced"
+    }
+  },
+  "rf": {
+    "best_value_auc": 0.9427761509259766,
+    "best_params": {
+      "n_estimators": 600,
+      "max_depth": 20,
+      "min_samples_leaf": 1,
+      "min_samples_split": 4,
+      "max_features": "sqrt",
+      "class_weight": "balanced"
+    }
+  },
+  "xgb": {
+    "best_value_auc": 0.9446945951784784,
+    "best_params": {
+      "learning_rate": 0.03682256556077571,
+      "max_depth": 10,
+      "n_estimators": 900,
+      "subsample": 0.9021060368638271,
+      "colsample_bytree": 0.8763946175478889,
+      "scale_pos_weight": 2.754225280541673,
+      "min_child_weight": 1.0036564941506991,
+      "gamma": 0.6259463219433882
+    }
+  }
+}

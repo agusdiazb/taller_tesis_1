@@ -1,0 +1,81 @@
+feature,importance,model
+lead_time,0.22096077871747133,Random Forest
+no_of_special_requests,0.12985465564944643,Random Forest
+avg_price_per_room,0.12321859961785334,Random Forest
+price_per_guest,0.10866364961696581,Random Forest
+lead_time_bin_181-365,0.04953115921112778,Random Forest
+total_nights,0.04258176713337237,Random Forest
+market_segment_type_Online,0.037387943688449124,Random Forest
+lead_time_bin_0-7,0.0312342946678739,Random Forest
+market_segment_type_Offline,0.025774804906515583,Random Forest
+is_online_high_leadtime,0.021088118376627336,Random Forest
+is_high_season,0.020174059695353967,Random Forest
+lead_time_bin_91-180,0.019901991174583338,Random Forest
+total_guests,0.015965066139066023,Random Forest
+is_arrival_weekend,0.015484222446446925,Random Forest
+lead_time_bin_31-90,0.013154190049256205,Random Forest
+no_of_adults,0.012965274527741613,Random Forest
+lead_time_bin_8-30,0.011445976319263512,Random Forest
+required_car_parking_space,0.009455454210213094,Random Forest
+stay_type_2_3_nights,0.008750594883325453,Random Forest
+type_of_meal_plan_Meal Plan 1,0.008727415913594386,Random Forest
+stay_type_4plus_nights,0.008665354081945737,Random Forest
+room_type_reserved_Room_Type 1,0.007704609495974085,Random Forest
+stay_type_1_night,0.007192550068072677,Random Forest
+type_of_meal_plan_Meal Plan 2,0.007170943588955056,Random Forest
+room_type_reserved_Room_Type 4,0.006802341847369889,Random Forest
+type_of_meal_plan_Not Selected,0.0067299689946742096,Random Forest
+market_segment_type_Corporate,0.005899892408476612,Random Forest
+lead_time_bin_365+,0.004186876523177549,Random Forest
+has_history,0.004166565333270292,Random Forest
+no_of_children,0.00411226027433488,Random Forest
+is_family,0.0031921735961992384,Random Forest
+room_type_reserved_Room_Type 2,0.0024975502216147533,Random Forest
+room_type_reserved_Room_Type 6,0.0014576269840109138,Random Forest
+room_type_reserved_Room_Type 5,0.0014251204877054019,Random Forest
+market_segment_type_Aviation,0.0009232046746538029,Random Forest
+previous_cancellation_ratio,0.0005941938524877049,Random Forest
+market_segment_type_Complementary,0.000521750878173371,Random Forest
+room_type_reserved_Room_Type 7,0.0003989764884285827,Random Forest
+room_type_reserved_Room_Type 3,3.758654991186743e-05,Random Forest
+type_of_meal_plan_Meal Plan 3,4.367060159165318e-07,Random Forest
+market_segment_type_Online,0.16599200665950775,XGBoost
+lead_time_bin_181-365,0.15923146903514862,XGBoost
+lead_time_bin_0-7,0.08708972483873367,XGBoost
+lead_time_bin_365+,0.07754147052764893,XGBoost
+required_car_parking_space,0.05388300120830536,XGBoost
+is_online_high_leadtime,0.041764888912439346,XGBoost
+no_of_special_requests,0.041380371898412704,XGBoost
+lead_time_bin_91-180,0.03457651287317276,XGBoost
+has_history,0.03348904103040695,XGBoost
+total_guests,0.027234917506575584,XGBoost
+market_segment_type_Offline,0.019819146022200584,XGBoost
+lead_time,0.019428718835115433,XGBoost
+lead_time_bin_8-30,0.016091158613562584,XGBoost
+stay_type_4plus_nights,0.014631431549787521,XGBoost
+market_segment_type_Aviation,0.011964100413024426,XGBoost
+lead_time_bin_31-90,0.011650343425571918,XGBoost
+avg_price_per_room,0.01164752896875143,XGBoost
+market_segment_type_Corporate,0.011063775978982449,XGBoost
+type_of_meal_plan_Meal Plan 2,0.010864395648241043,XGBoost
+no_of_adults,0.010057087056338787,XGBoost
+price_per_guest,0.009895674884319305,XGBoost
+is_high_season,0.009521100670099258,XGBoost
+stay_type_1_night,0.009434081614017487,XGBoost
+total_nights,0.009325227700173855,XGBoost
+room_type_reserved_Room_Type 2,0.009279366582632065,XGBoost
+room_type_reserved_Room_Type 5,0.008742579258978367,XGBoost
+type_of_meal_plan_Meal Plan 1,0.00862518884241581,XGBoost
+room_type_reserved_Room_Type 4,0.008163359947502613,XGBoost
+type_of_meal_plan_Not Selected,0.007844296284019947,XGBoost
+no_of_children,0.0073594688437879086,XGBoost
+stay_type_2_3_nights,0.007339630275964737,XGBoost
+previous_cancellation_ratio,0.007269206456840038,XGBoost
+is_arrival_weekend,0.007223529275506735,XGBoost
+is_family,0.007223041728138924,XGBoost
+room_type_reserved_Room_Type 1,0.007216165773570538,XGBoost
+room_type_reserved_Room_Type 6,0.0057343412190675735,XGBoost
+market_segment_type_Complementary,0.005462039727717638,XGBoost
+room_type_reserved_Room_Type 7,0.004940554965287447,XGBoost
+type_of_meal_plan_Meal Plan 3,0.0,XGBoost
+room_type_reserved_Room_Type 3,0.0,XGBoost

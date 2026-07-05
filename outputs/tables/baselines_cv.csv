@@ -1,0 +1,4 @@
+modelo,auc_mean,auc_std,f1_mean,f1_std,recall_mean,recall_std
+Logistic Regression,0.8665,0.0086,0.6781,0.0141,0.6282,0.0223
+Random Forest,0.9394,0.0044,0.8155,0.0111,0.7852,0.0142
+XGBoost,0.9387,0.0045,0.8064,0.0121,0.7716,0.0206

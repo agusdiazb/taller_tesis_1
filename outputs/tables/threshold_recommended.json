@@ -1,0 +1,20 @@
+{
+  "winner_model": "XGBoost",
+  "proba_column": "proba_xgb_ensemble",
+  "fn_cost": 3.0,
+  "fp_cost": 1.0,
+  "recommended": {
+    "threshold": 0.45,
+    "expected_cost": 0.21514,
+    "precision": 0.764982,
+    "recall": 0.87037,
+    "f1": 0.81428,
+    "specificity": 0.869595,
+    "action_rate": 0.372976,
+    "tn": 6355,
+    "fp": 953,
+    "fn": 462,
+    "tp": 3102
+  },
+  "note": "Este threshold está optimizado sobre test (atajo práctico). Para máxima rigurosidad, calibrarlo en validación/CV y luego reportar su desempeño final en test."
+}
